@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="../styles/contact.css" />
+  </head>
+  <body>
+    <header class="header">
+      <h2 class="logo"><a href="../index.html">DineroLi</a></h2>
+      <div class="burger" onclick="toggleMenu()">☰</div>
+      <nav class="navbar">
+        <ul>
+          <li><a href="./../index.html">Home</a></li>
+          <li><a href="./../pages/about.html">About</a></li>
+          <li><a href="../pages/press.html">Press Kit</a></li>
+          <li><a href="./../pages/faqs.html">FAQ</a></li>
+          <li>
+            <a href="../pages/conteact.html" class="nav-link active">Contact</a>
+          </li>
+        </ul>
+      </nav>
+      <button class="cn-btn">
+        <a href="../pages/conteact.html">Contact Us</a>
+      </button>
+    </header>
+
+    <form class="contact">
+      <div class="cn-tx">
+        <h2>Get in Touch</h2>
+        <p>
+          Have a question or need assistance? Feel free to reach out to us
+          through the contact form below. We'll get back to you as soon as
+          possible.
+        </p>
+      </div>
+      <div class="row">
+        <div class="field">
+          <label for="first">First Name *</label>
+          <input type="text" id="first" name="first" required />
+        </div>
+        <div class="field">
+          <label for="last">Last Name *</label>
+          <input type="text" id="last" name="last" required />
+        </div>
+      </div>
+
+      <div class="field">
+        <label for="email">Email *</label>
+        <input type="email" id="email" name="email" required />
+      </div>
+
+      <div class="field">
+        <label for="title">Title *</label>
+        <input type="text" id="title" name="title" required />
+      </div>
+
+      <div class="field">
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="4"></textarea>
+      </div>
+
+      <button type="submit">Submit</button>
+    </form>
+
+    <!--Footer -->
+    <footer class="footer">
+      <div class="left">
+        <div class="bt">
+          <h1>DineroLi</h1>
+        </div>
+        <div class="left-ph">
+          <p>123-456-7890 info@mysite.com</p>
+
+          <p>500 Terry Francine St. San Francisco, CA 94158</p>
+
+          <div class="left-btl">
+            <button class="left-bt">Book a Demo</button>
+            <div>
+              <a href="#">Privacy Policy</a>
+              <a href="#">Accessibility Statement</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="right">
+        <form class="rg" action="#" method="POST">
+          <h1>Subscribe to Our Newsletter</h1>
+          <div>
+            <input type="email" name="email" id="emaila" required />
+            <label for="email">Email *</label>
+          </div>
+
+          <div>
+            <input
+              type="checkbox"
+              id="scales"
+              required
+              class="custom-checkbox-input"
+            />
+            <label for="scales" class="custom-checkbox-label"
+              >Yes, subscribe me to your newsletter.*</label
+            >
+          </div>
+
+          <button class="ft-bt" type="submit">Submit</button>
+        </form>
+        <p>&copy; 2035 by DineroLi. Powered and secured by Wix</p>
+      </div>
+    </footer>
+
+    <script>
+      function toggleMenu() {
+        const navbar = document.querySelector(".navbar");
+        navbar.classList.toggle("show");
+      }
+
+      // დახურეთ მენიუ ბმულზე დაჭერისას
+      document.querySelectorAll(".navbar a").forEach((link) => {
+        link.addEventListener("click", () => {
+          document.querySelector(".navbar").classList.remove("show");
+        });
+      });
+    </script>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>

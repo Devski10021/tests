@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="../styles/faqs.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header class="header">
+      <h2 class="logo"><a href="../index.html">DineroLi</a></h2>
+      <div class="burger" onclick="toggleMenu()">☰</div>
+      <nav class="navbar">
+        <ul>
+          <li><a href="./../index.html">Home</a></li>
+          <li><a href="./../pages/about.html">About</a></li>
+          <li><a href="../pages/press.html">Press Kit</a></li>
+          <li>
+            <a href="./../pages/faqs.html" class="nav-link active">FAQ</a>
+          </li>
+          <li>
+            <a href="../pages/conteact.html">Contact</a>
+          </li>
+        </ul>
+      </nav>
+      <button class="cn-btn">
+        <a href="../pages/conteact.html">Contact Us</a>
+      </button>
+    </header>
+
+    <!--FAQS-->
+
+    <section class="faqs">
+      <h1 class="faq-title">FAQs</h1>
+
+      <div class="faq-item">
+        <div class="faq-question">
+          <span>How secure is my financial data?</span>
+        </div>
+        <div class="faq-answer">
+          <p>
+            We prioritize the security and confidentiality of your financial
+            information. DineroLi employs advanced encryption technologies to
+            safeguard your data and ensure secure transactions.
+          </p>
+        </div>
+      </div>
+
+      <div class="underline"></div>
+
+      <div class="faq-item">
+        <div class="faq-question">
+          <span>Is DineroLi available on multiple devices?</span>
+        </div>
+        <div class="faq-answer">
+          <p>
+            Yes, DineroLi is compatible with a wide range of devices, including
+            smartphones, tablets, and desktop computers. You can access your
+            financial information seamlessly across all your devices.
+          </p>
+        </div>
+      </div>
+
+      <div class="underline"></div>
+
+      <div class="faq-item">
+        <div class="faq-question">
+          <span>Can I sync my bank accounts with DineroLi?</span>
+        </div>
+        <div class="faq-answer">
+          <p>
+            DineroLi allows you to securely link your bank accounts for
+            automated transaction syncing. This feature enables you to view all
+            your financial data in one place, making it easier to manage your
+            finances.
+          </p>
+        </div>
+      </div>
+
+      <div class="underline"></div>
+
+      <div class="faq-item">
+        <div class="faq-question">
+          <span>How can DineroLi help me save money?</span>
+        </div>
+        <div class="faq-answer">
+          <p>
+            We prioritize the security and confidentiality of your financial
+            information. DineroLi employs advanced encryption technologies to
+            safeguard your data and ensure secure transactions.
+          </p>
+        </div>
+      </div>
+
+      <div class="underline"></div>
+
+      <div class="faq-item">
+        <div class="faq-question">
+          <span>What customer support options does DineroLi offer?</span>
+        </div>
+        <div class="faq-answer">
+          <p>
+            Yes, DineroLi is compatible with a wide range of devices, including
+            smartphones, tablets, and desktop computers. You can access your
+            financial information seamlessly across all your devices.
+          </p>
+        </div>
+      </div>
+
+      <div class="underline"></div>
+
+      <div class="faq-item">
+        <div class="faq-question">
+          <span>Is DineroLi free to use?</span>
+        </div>
+        <div class="faq-answer">
+          <p>
+            DineroLi allows you to securely link your bank accounts for
+            automated transaction syncing. This feature enables you to view all
+            your financial information seamlessly across all your devices.
+          </p>
+        </div>
+      </div>
+
+      <div class="underline"></div>
+    </section>
+
+    <!--Footer-->
+
+    <footer class="footer">
+      <div class="left">
+        <div class="bt">
+          <h1>DineroLi</h1>
+        </div>
+        <div class="left-ph">
+          <p>123-456-7890 info@mysite.com</p>
+
+          <p>500 Terry Francine St. San Francisco, CA 94158</p>
+
+          <div class="left-btl">
+            <button class="left-bt">Book a Demo</button>
+            <div class="priv">
+              <a href="#">Privacy Policy</a>
+              <a href="#">Accessibility Statement</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="right">
+        <form class="rg" action="#" method="POST">
+          <h1>Subscribe to Our Newsletter</h1>
+          <div>
+            <input type="email" name="email" id="email" required />
+            <label for="email">Email *</label>
+          </div>
+
+          <div>
+            <input
+              type="checkbox"
+              id="scales"
+              required
+              class="custom-checkbox-input"
+            />
+            <label for="scales" class="custom-checkbox-label"
+              >Yes, subscribe me to your newsletter.*</label
+            >
+          </div>
+
+          <button class="ft-bt" type="submit">Submit</button>
+        </form>
+        <p >&copy; 2035 by DineroLi. Powered and secured by Wix</p>
+      </div>
+    </footer>
+
+    <script>
+      function toggleMenu() {
+        const navbar = document.querySelector(".navbar");
+        navbar.classList.toggle("show");
+      }
+
+      // დახურეთ მენიუ ბმულზე დაჭერისას
+      document.querySelectorAll(".navbar a").forEach((link) => {
+        link.addEventListener("click", () => {
+          document.querySelector(".navbar").classList.remove("show");
+        });
+      });
+    </script>
+  </body>
+</html>

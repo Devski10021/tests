@@ -1,0 +1,594 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* --- Header --- */
+header {
+  display: flex;
+  justify-content: space-between;
+  background-color: #151f72;
+  width: 100%;
+  height: 80px;
+  align-items: center;
+  padding: 0 15px;
+  position: relative;
+  z-index: 1000;
+}
+.logo a {
+  color: white;
+  text-decoration: none;
+  font-size: 18px;
+}
+.navbar ul {
+  display: flex;
+  gap: 30px;
+  list-style: none;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+.navbar a:hover {
+  color: #adc8ff;
+}
+.nav-link.active {
+  color: #adc8ff;
+}
+.cn-btn {
+  border: 1px solid white;
+  border-radius: 20px;
+  width: 100px;
+  height: 35px;
+  background-color: #261f72;
+  margin-left: 15px;
+  color: white;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.cn-btn:hover {
+  background-color: white;
+}
+
+.cn-btn a {
+  color: white;
+  text-decoration: none;
+}
+.cn-btn:hover a {
+  color: black;
+}
+.burger {
+  display: none;
+  font-size: 28px;
+  color: white;
+  cursor: pointer;
+  z-index: 1001;
+}
+
+/* --- Contact Text (.cn-tx) --- */
+.cn-tx {
+  width: 90%;
+  max-width: 450px;
+  margin: 50px auto 30px auto;
+  text-align: center;
+}
+.cn-tx h2 {
+  font-size: 28px;
+  margin-bottom: 15px;
+  color: #000000;
+}
+.cn-tx p {
+  font-size: 16px;
+  color: #333;
+  margin-bottom: 0;
+}
+
+/*
+====================================
+  2. Main Sections (Discover, Report, Industry)
+====================================
+*/
+
+/* --- Discover --- */
+.discov {
+  display: flex;
+  justify-content: space-around;
+  gap: 90px;
+  padding: 50px;
+  align-items: center;
+  width: 100%;
+  height: 120vh;
+  font-family: "Merriweather", serif;
+}
+.disc1 {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  max-width: 45%;
+}
+.disc1 h1 {
+  font-size: 45px;
+  font-weight: 370;
+}
+.disc1 img {
+  width: 550px;
+  height: 500px;
+  object-fit: cover;
+}
+.disc2 {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  font-weight: 300;
+  margin-top: 50px;
+  max-width: 45%;
+}
+.disc2 p {
+  max-width: 300px;
+  font-size: 12px;
+  line-height: 1.6;
+}
+.disc2 h3 {
+  font-size: 20px;
+  font-weight: 300;
+}
+.disc-btn {
+  width: 165px;
+  height: 35px;
+  background-color: #d23828;
+  border: 1px solid #d23828;
+  border-radius: 25px;
+  color: white;
+  margin-top: 20px;
+  cursor: pointer;
+  transition: 0.6s ease;
+}
+.disc-btn:hover {
+  background-color: white;
+  color: #d23828;
+  border: 1px solid #d23828;
+}
+
+/* --- Latest Report --- */
+.lat-report {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  width: 100%;
+  padding: 50px;
+}
+.repo1 {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  max-width: 45%;
+}
+.repo1 p {
+  max-width: 250px;
+  font-size: 12px;
+  line-height: 1.6;
+}
+.repo1 h3 {
+  font-size: 20px;
+  font-weight: 300;
+}
+.repo2 img {
+  width: 550px;
+  height: 600px;
+  object-fit: cover;
+}
+.repo-btn {
+  width: 165px;
+  height: 35px;
+  background-color: #d23828;
+  border: 1px solid #d23828;
+  border-radius: 25px;
+  color: white;
+  margin-top: 20px;
+  cursor: pointer;
+  transition: 0.6s ease;
+}
+.repo-btn:hover {
+  background-color: white;
+  color: #d23828;
+  border: 1px solid #d23828;
+}
+
+/* --- Industry --- */
+.industry {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  padding: 50px;
+  gap: 100px;
+  width: 100%;
+  height: 100vh;
+}
+.industry1 img {
+  width: 550px;
+  height: 500px;
+  object-fit: cover;
+}
+.industry2 {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  max-width: 45%;
+}
+.industry2 h3 {
+  font-size: 22px;
+  font-weight: 300;
+}
+.industry2 p {
+  max-width: 250px;
+  font-size: 12px;
+  line-height: 1.6;
+}
+.industry-btn {
+  width: 165px;
+  height: 35px;
+  background-color: #d23828;
+  border: 1px solid #d23828;
+  border-radius: 25px;
+  color: white;
+  margin-top: 20px;
+  cursor: pointer;
+  transition: 0.6s ease;
+}
+.industry-btn:hover {
+  background-color: white;
+  color: #d23828;
+  border: 1px solid #d23828;
+}
+
+/*
+====================================
+  3. Footer Section
+====================================
+*/
+
+.footer {
+  display: flex;
+  justify-content: space-around;
+  align-items: flex-start;
+  background-color: #1c1579;
+  width: 100%;
+  height: 100vh;
+  font-family: "Merriweather", serif;
+  padding: 80px 20px;
+}
+
+.left {
+  display: flex;
+  flex-direction: column;
+  gap: 100px;
+  color: white;
+  flex-basis: 45%;
+}
+.left-ph {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+.bt h1 {
+  font-size: 22px;
+  font-weight: 300;
+}
+.left-ph p {
+  max-width: 190px;
+  font-size: 13px;
+  font-weight: 300;
+}
+.left-btl {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+.left-btl > div {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  align-items: flex-start;
+}
+.left-btl a {
+  text-decoration: none;
+  color: white;
+  font-size: 12px;
+}
+.left-bt {
+  width: 170px;
+  height: 35px;
+  color: white;
+  background-color: #1c1579;
+  border: 1px solid white;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+.left-bt:hover {
+  background-color: white;
+  color: black;
+}
+
+.right {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 80px;
+  background-color: #1c1579;
+  color: white;
+  flex-basis: 45%;
+}
+.rg {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 30px;
+  width: 100%;
+  padding: 20px 0;
+}
+.rg h1 {
+  font-size: 24px;
+  font-weight: 300;
+  margin-bottom: 15px;
+}
+.rg > div:nth-child(2) {
+  display: flex;
+  flex-direction: column;
+  width: 320px;
+  position: relative;
+  gap: 5px;
+}
+#email {
+  border: none;
+  border-radius: 0;
+  background-color: transparent;
+  border-bottom: 2px solid white;
+  color: white;
+  font-size: 16px;
+  padding: 8px 0 5px 0;
+  width: 100%;
+}
+#email:focus {
+  outline: none;
+  border-bottom: 2px solid #adc8ff;
+}
+.rg label[for="email"] {
+  font-size: 13px;
+  color: #ffffff;
+  order: -1;
+}
+.ft-bt {
+  width: 320px;
+  height: 40px;
+  background-color: #f7301c;
+  color: white;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  font-size: 15px;
+  transition: 0.3s ease;
+}
+.ft-bt:hover {
+  background-color: white;
+  color: #f7301c;
+  border: 1px solid #f7301c;
+}
+.right p {
+  font-size: 13px;
+  font-weight: 300;
+}
+/* Checkbox Styles */
+.custom-checkbox-input {
+  position: absolute;
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+.custom-checkbox-label {
+  display: inline-flex;
+  align-items: center;
+  cursor: pointer;
+  font-size: 11px;
+  font-weight: 300;
+  margin-right: 0;
+  color: white;
+}
+.custom-checkbox-label::before {
+  content: "";
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  border: 1px solid white;
+  margin-right: 10px;
+  background-color: transparent;
+  transition: background-color 0.2s, border-color 0.2s;
+}
+.custom-checkbox-input:checked + .custom-checkbox-label::before {
+  background-color: #fdfeff;
+  border-color: #adc8ff;
+}
+.custom-checkbox-input:checked + .custom-checkbox-label::after {
+  content: "✓";
+  position: absolute;
+  display: block;
+  color: #1c1579;
+  font-size: 16px;
+  line-height: 1;
+  transform: translate(3px, 0px);
+  font-weight: bold;
+}
+.custom-checkbox-input:invalid:not(:focus):not(:checked)
+  + .custom-checkbox-label {
+  color: rgb(255, 255, 255);
+}
+.custom-checkbox-input:invalid:not(:focus):not(:checked)
+  + .custom-checkbox-label::before {
+  border-color: rgb(255, 255, 255);
+}
+
+@media (max-width: 1024px) {
+  /* --- Header (მენიუს დამალვა) --- */
+  .cn-btn,
+  .navbar {
+    display: none;
+  }
+  .burger {
+    display: block;
+  }
+
+  .discov,
+  .lat-report,
+  .industry {
+    flex-direction: column;
+    height: auto;
+    padding: 50px 20px;
+    gap: 40px;
+    align-items: center;
+    text-align: center;
+  }
+
+  .disc1 img,
+  .repo2 img,
+  .industry1 img {
+    width: 100%;
+    max-width: 450px;
+    height: auto;
+    object-fit: contain;
+  }
+
+  .disc1,
+  .disc2,
+  .repo1,
+  .repo2,
+  .industry1,
+  .industry2 {
+    max-width: 100%;
+    align-items: center;
+  }
+
+  /* Latest Report */
+  .lat-report .repo1 {
+    order: 2;
+  }
+  .lat-report .repo2 {
+    order: 1;
+  }
+
+  /* --- Footer  --- */
+  .footer {
+    padding: 50px 15px;
+    height: auto;
+    align-items: flex-start;
+    justify-content: space-between;
+  }
+  .left,
+  .right {
+    flex-basis: 48%;
+    gap: 40px;
+  }
+  .right {
+    align-items: flex-start;
+  }
+}
+
+@media (max-width: 768px) {
+  /* --- Header --- */
+  .navbar {
+    flex-direction: column;
+    width: 100%;
+    position: absolute;
+    top: 80px;
+    left: 0;
+
+    background-color: white;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.4s ease-in-out;
+    display: flex;
+  }
+
+  .navbar.show {
+    max-height: 500px;
+  }
+
+  .navbar.show a {
+    color: black;
+  }
+
+  .navbar.show a:hover,
+  .navbar.show .nav-link.active {
+    color: #adc8ff;
+  }
+
+  .navbar ul {
+    flex-direction: column;
+    gap: 15px;
+    align-items: center;
+    padding: 10px 0 20px 0;
+  }
+
+  /* --- Main Sections  --- */
+  .discov,
+  .lat-report,
+  .industry {
+    padding: 30px 15px;
+  }
+
+  .disc1 h1 {
+    font-size: 30px;
+  }
+
+  /* --- Footer  --- */
+  .footer {
+    flex-direction: column;
+    height: auto;
+    padding: 50px 15px;
+    gap: 50px;
+    align-items: center;
+    text-align: center;
+  }
+
+  .left,
+  .right {
+    flex-basis: 100%;
+    align-items: center;
+  }
+
+  .left-ph {
+    align-items: center;
+    gap: 20px;
+  }
+  .left-btl {
+    flex-direction: column;
+    gap: 15px;
+  }
+  .left-btl > div {
+    align-items: center;
+  }
+
+  .rg {
+    align-items: center;
+    padding: 0;
+  }
+  .rg > div:nth-child(2) {
+    width: 100%;
+    max-width: 320px;
+  }
+  .ft-bt {
+    width: 100%;
+    max-width: 320px;
+  }
+  .custom-checkbox-label {
+    margin-right: 0;
+  }
+
+  .right {
+    text-align: left;
+  }
+}

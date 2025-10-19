@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="../styles/press.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header class="header">
+      <h2 class="logo"><a href="../index.html">DineroLi</a></h2>
+      <div class="burger" onclick="toggleMenu()">☰</div>
+      <nav class="navbar">
+        <ul>
+          <li><a href="./../index.html">Home</a></li>
+          <li><a href="./../pages/about.html">About</a></li>
+          <li>
+            <a href="../pages/press.html" class="nav-link active">Press Kit</a>
+          </li>
+          <li>
+            <a href="./../pages/faqs.html">FAQ</a>
+          </li>
+          <li>
+            <a href="../pages/conteact.html">Contact</a>
+          </li>
+        </ul>
+      </nav>
+      <button class="cn-btn">
+        <a href="../pages/conteact.html">Contact Us</a>
+      </button>
+    </header>
+
+    <!--Discover-->
+
+    <section class="discov">
+      <div class="disc1">
+        <h1>Discover DineroLi</h1>
+        <img
+          src="https://static.wixstatic.com/media/11062b_d501f436970747e0a9dec680ac7b5b81~mv2.jpg/v1/fill/w_970,h_878,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/11062b_d501f436970747e0a9dec680ac7b5b81~mv2.jpg"
+          alt="alt text"
+        />
+      </div>
+      <div class="disc2">
+        <h3>Overview</h3>
+
+        <p>Digital Financial Solutions</p>
+        <p>
+          DineroLi is a cutting-edge financial app designed to streamline your
+          financial management. With user-friendly features and innovative
+          tools, DineroLi empowers individuals to take control of their
+          finances, track expenses, set budgets, and achieve their financial
+          goals with ease.
+        </p>
+        <button class="disc-btn">Download Presskit</button>
+      </div>
+    </section>
+
+    <section class="lat-report">
+      <div class="repo1">
+        <h3>Latest Reports</h3>
+        <p>Powerful Tools Included</p>
+        <p>
+          DineroLi offers a range of features including expense tracking, budget
+          planning, goal setting, and financial insights. Our app provides
+          real-time updates on your financial health and personalized
+          recommendations to help you make informed decisions and improve your
+          financial well-being.
+        </p>
+        <button class="repo-btn">Download Presskit</button>
+      </div>
+      <div class="repo2">
+        <img
+          src="https://static.wixstatic.com/media/11062b_29153d68327e443b889640e85310e7ee~mv2.jpg/v1/fill/w_970,h_878,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/11062b_29153d68327e443b889640e85310e7ee~mv2.jpg"
+          alt="alt text"
+        />
+      </div>
+    </section>
+
+    <!--Industry Trends-->
+
+    <section class="industry">
+      <div class="industry1">
+        <img
+          src="https://static.wixstatic.com/media/11062b_e41e4a60e758402ca1d3b15c9ecc7017~mv2.jpeg/v1/fill/w_970,h_843,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/11062b_e41e4a60e758402ca1d3b15c9ecc7017~mv2.jpeg"
+          alt="alt"
+        />
+      </div>
+      <div class="industry2">
+        <h3>Industry Trends</h3>
+        <p>Protecting Your Data</p>
+        <p>
+          At DineroLi, we prioritize the security and privacy of your financial
+          information. Our app uses advanced encryption technology to safeguard
+          your data and ensure that your personal and financial details are
+          protected at all times.
+        </p>
+        <button class="industry-btn">Download Presskit</button>
+      </div>
+    </section>
+
+    <!--Footer-->
+    <footer class="footer">
+      <div class="left">
+        <div class="bt">
+          <h1>DineroLi</h1>
+        </div>
+        <div class="left-ph">
+          <p>123-456-7890 info@mysite.com</p>
+
+          <p>500 Terry Francine St. San Francisco, CA 94158</p>
+
+          <div class="left-btl">
+            <button class="left-bt">Book a Demo</button>
+            <div>
+              <a href="#">Privacy Policy</a>
+              <a href="#">Accessibility Statement</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="right">
+        <form class="rg" action="#" method="POST">
+          <h1>Subscribe to Our Newsletter</h1>
+          <div>
+            <input type="email" name="email" id="email" required />
+            <label for="email">Email *</label>
+          </div>
+
+          <div>
+            <input
+              type="checkbox"
+              id="scales"
+              required
+              class="custom-checkbox-input"
+            />
+            <label for="scales" class="custom-checkbox-label"
+              >Yes, subscribe me to your newsletter.*</label
+            >
+          </div>
+
+          <button class="ft-bt" type="submit">Submit</button>
+        </form>
+        <p >&copy; 2035 by DineroLi. Powered and secured by Wix</p>
+      </div>
+    </footer>
+
+    <script>
+      function toggleMenu() {
+        const navbar = document.querySelector(".navbar");
+        navbar.classList.toggle("show");
+      }
+
+      // დახურეთ მენიუ ბმულზე დაჭერისას
+      document.querySelectorAll(".navbar a").forEach((link) => {
+        link.addEventListener("click", () => {
+          document.querySelector(".navbar").classList.remove("show");
+        });
+      });
+    </script>
+  </body>
+</html>

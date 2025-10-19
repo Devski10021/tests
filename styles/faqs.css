@@ -1,0 +1,512 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Header */
+header {
+  display: flex;
+  justify-content: space-between;
+  background-color: #151f72;
+  width: 100%;
+  height: 80px;
+  align-items: center;
+  padding: 0 15px;
+  position: relative;
+  z-index: 1000;
+}
+.logo a {
+  color: white;
+  text-decoration: none;
+  font-size: 18px;
+}
+
+.navbar ul {
+  display: flex;
+  gap: 30px;
+  list-style: none;
+}
+.navbar a {
+  color: white;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+.navbar a:hover {
+  color: #adc8ff;
+}
+.nav-link.active {
+  color: #adc8ff;
+}
+.cn-btn {
+  border: 1px solid white;
+  border-radius: 20px;
+  width: 100px;
+  height: 35px;
+  background-color: #261f72;
+  margin-left: 15px;
+  color: white;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.cn-btn:hover {
+  background-color: white;
+}
+
+.cn-btn a {
+  color: white;
+  text-decoration: none;
+}
+.cn-btn:hover a {
+  /* როდესაც მაუსი დგას ღილაკზე (.cn-btn), მისი შიდა ლინკის (a) ფერი ხდება შავი */
+  color: black;
+}
+.burger {
+  display: none;
+  font-size: 28px;
+  color: white;
+  cursor: pointer;
+  z-index: 1001;
+}
+
+.cn-tx {
+  width: 90%;
+  max-width: 450px;
+  margin: 50px auto 30px auto;
+  text-align: center;
+}
+
+.cn-tx h2 {
+  font-size: 28px;
+  margin-bottom: 15px;
+  color: #000000;
+}
+
+.cn-tx p {
+  font-size: 16px;
+  color: #333;
+  margin-bottom: 0;
+}
+
+.faqs {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  background-color: #0c112c;
+  padding: 70px 0;
+  font-family: "Merriweather", serif;
+}
+
+.faq-title {
+  color: white;
+  font-size: 45px;
+  font-weight: bold;
+  width: 80%;
+  max-width: 1000px;
+  margin-bottom: 40px;
+  text-align: left;
+  padding: 0 15px;
+}
+
+.faq-item {
+  display: flex;
+  justify-content: space-between;
+  width: 80%;
+  max-width: 1000px;
+  margin-bottom: 40px;
+  margin-top: 25px;
+  padding: 0 15px;
+}
+
+.faq-question {
+  display: flex;
+  flex-direction: column;
+  flex-basis: 35%;
+}
+
+.faq-answer {
+  flex-basis: 60%;
+}
+
+.faq-question span {
+  color: white;
+  line-height: 1.6;
+  font-weight: bold;
+  font-size: 15px;
+}
+
+.faq-answer p {
+  color: white;
+  line-height: 1.6;
+  font-weight: 300;
+  font-size: 13px;
+  max-width: 480px;
+}
+
+.underline {
+  width: calc(80% - 30px);
+  max-width: 970px;
+  height: 1px;
+  background-color: #ffffff;
+  margin: 30px auto;
+}
+
+.footer {
+  display: flex;
+  justify-content: space-around;
+  align-items: flex-start;
+  background-color: #1c1579;
+  width: 100%;
+  height: 100vh;
+  font-family: "Merriweather", serif;
+  padding: 80px 20px;
+}
+
+.left {
+  display: flex;
+  flex-direction: column;
+  gap: 100px;
+  color: white;
+  flex-basis: 40%;
+}
+
+.left-ph {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.bt h1 {
+  font-size: 22px;
+  font-weight: 300;
+}
+.left-ph p {
+  max-width: 190px;
+  font-size: 13px;
+  font-weight: 300;
+}
+
+.left-btl {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.left-btl > div {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  align-items: flex-start;
+}
+
+.left-btl a {
+  text-decoration: none;
+  color: white;
+  font-size: 12px;
+}
+
+.left-bt {
+  width: 170px;
+  height: 35px;
+  color: white;
+  background-color: #1c1579;
+  border: 1px solid white;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.left-bt:hover {
+  background-color: white;
+  color: black;
+}
+
+.right {
+  display: flex;
+  flex-direction: column;
+  gap: 80px;
+  background-color: #1c1579;
+  color: white;
+  flex-basis: 40%;
+}
+
+.rg {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 30px;
+  width: 100%;
+  padding: 20px;
+}
+
+.rg h1 {
+  font-size: 24px;
+  font-weight: 300;
+  margin-bottom: 15px;
+}
+
+.rg > div:nth-child(2) {
+  display: flex;
+  flex-direction: column;
+  width: 320px;
+  position: relative;
+  gap: 5px;
+}
+
+#email {
+  border: none;
+  border-radius: 0;
+  background-color: transparent;
+  border-bottom: 2px solid white;
+  color: white;
+  font-size: 16px;
+  padding: 8px 0 5px 0;
+}
+
+#email:focus {
+  outline: none;
+  border-bottom: 2px solid #adc8ff;
+}
+
+.rg label[for="email"] {
+  font-size: 13px;
+  color: #ffffff;
+  order: -1;
+}
+
+.ft-bt {
+  width: 320px;
+  height: 40px;
+  background-color: #f7301c;
+  color: white;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  font-size: 15px;
+  transition: 0.3s ease;
+}
+.ft-bt:hover {
+  background-color: white;
+  color: #f7301c;
+  border: 1px solid #f7301c;
+}
+
+.right p {
+  font-size: 13px;
+  font-weight: 300;
+}
+
+/* Checkbox Styles */
+.custom-checkbox-input {
+  position: absolute;
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.custom-checkbox-label {
+  display: inline-flex;
+  align-items: center;
+  cursor: pointer;
+  font-size: 11px;
+  font-weight: 300;
+  margin-right: 100px;
+  color: white;
+}
+
+.custom-checkbox-label::before {
+  content: "";
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  border: 1px solid white;
+  margin-right: 10px;
+  background-color: transparent;
+  transition: background-color 0.2s, border-color 0.2s;
+}
+
+.custom-checkbox-input:checked + .custom-checkbox-label::before {
+  background-color: #fdfeff;
+  border-color: #adc8ff;
+}
+
+.custom-checkbox-input:checked + .custom-checkbox-label::after {
+  content: "✓";
+  position: absolute;
+  display: block;
+  color: #1c1579;
+  font-size: 16px;
+  line-height: 1;
+  transform: translate(3px, 0px);
+  font-weight: bold;
+}
+
+.custom-checkbox-input:invalid:not(:focus):not(:checked)
+  + .custom-checkbox-label {
+  color: rgb(255, 255, 255);
+}
+
+.custom-checkbox-input:invalid:not(:focus):not(:checked)
+  + .custom-checkbox-label::before {
+  border-color: rgb(255, 255, 255);
+}
+
+@media (max-width: 1024px) {
+  .footer {
+    padding: 50px 15px;
+    height: auto;
+  }
+
+  .left,
+  .right {
+    flex-basis: 45%;
+  }
+
+  .left {
+    gap: 50px;
+  }
+
+  .right {
+    gap: 40px;
+  }
+}
+
+@media (max-width: 768px) {
+  .cn-btn {
+    display: none;
+  }
+  .navbar {
+    flex-direction: column;
+    width: 100%;
+    position: absolute;
+    top: 80px;
+    left: 0;
+    background-color: #ffffff;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.4s ease-in-out;
+    display: flex;
+    z-index: 999;
+  }
+
+  .navbar.show {
+    max-height: 500px;
+  }
+
+  .navbar ul {
+    flex-direction: column;
+    gap: 15px;
+    align-items: center;
+    padding: 10px 0;
+  }
+  .burger {
+    display: block;
+  }
+
+  .navbar a {
+    color: black;
+  }
+
+  /* FAQs */
+  .faqs {
+    padding: 50px 15px;
+  }
+  .faq-title {
+    font-size: 30px;
+    margin-bottom: 30px;
+    width: 100%;
+    text-align: left;
+    padding: 0;
+  }
+  .faq-item {
+    flex-direction: column;
+    width: 100%;
+    gap: 15px;
+    padding: 0;
+  }
+  .faq-question,
+  .faq-answer {
+    flex-basis: 100%;
+    text-align: left;
+  }
+  .faq-answer p {
+    max-width: 100%;
+    text-align: left;
+  }
+  .underline {
+    width: 90%;
+    margin: 20px auto;
+  }
+
+  /* Footer */
+  .footer {
+    flex-direction: column;
+    height: 120vh;
+    padding: 50px 15px;
+    gap: 50px;
+    align-items: center;
+    text-align: center;
+  }
+
+  .left {
+    gap: 30px;
+    flex-basis: 100%;
+    width: 100%;
+    align-items: flex-start;
+  }
+  .left-ph {
+    align-items: flex-start;
+  }
+  .left-ph p {
+    max-width: 190px;
+    text-align: left;
+  }
+
+  .left-bt {
+    flex-direction: column;
+    gap: 15px;
+
+    align-items: center;
+  }
+  .left-btl > div {
+    align-items: center;
+  }
+  .right {
+    gap: 40px;
+    flex-basis: 100%;
+    align-items: center;
+    padding: 0;
+  }
+  .rg {
+    align-items: center;
+    padding: 0;
+  }
+  .rg > div:nth-child(2) {
+    width: 90%;
+    max-width: 320px;
+  }
+  .ft-bt {
+    width: 90%;
+    max-width: 320px;
+  }
+  .custom-checkbox-label {
+    margin-right: 0;
+  }
+}
+
+@media (max-width: 480px) {
+  header {
+    padding: 0 15px;
+  }
+  .faq-title {
+    font-size: 24px;
+  }
+  .left-btl {
+    flex-direction: column;
+    gap: 10px;
+  }
+}

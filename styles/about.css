@@ -1,0 +1,749 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  background-color: #221a80;
+  width: 100%;
+  height: 80px;
+  align-items: center;
+  position: relative;
+  padding: 10px 20px;
+  z-index: 1000;
+}
+
+.logo a {
+  color: white;
+  text-decoration: none;
+  font-size: 18px;
+}
+
+.navbar ul {
+  display: flex;
+  gap: 30px;
+  list-style: none;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.navbar a:hover {
+  color: #adc8ff;
+}
+
+.nav-link.active {
+  color: #adc8ff;
+}
+
+.ch-btn {
+  border: 1px solid white;
+  border-radius: 20px;
+  width: 100px;
+  height: 35px;
+  background-color: #261f72;
+  margin-left: 15px;
+  color: white;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.ch-btn:hover {
+  background-color: white;
+}
+
+.ch-btn a {
+  color: white;
+  text-decoration: none;
+}
+.ch-btn:hover a {
+  /* როდესაც მაუსი დგას ღილაკზე (.cn-btn), მისი შიდა ლინკის (a) ფერი ხდება შავი */
+  color: black;
+}
+.burger {
+  display: none; /* Initially hidden on desktop */
+  font-size: 28px;
+  color: white;
+  cursor: pointer;
+  z-index: 1001;
+}
+
+/* About Section Styles */
+
+.about {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  width: 100%;
+  height: auto;
+  padding: 80px 60px;
+  gap: 30px;
+  font-family: "Merriweather", serif;
+}
+
+.about h1 {
+  align-self: flex-start;
+  margin-bottom: 20px;
+  font-size: 47px;
+  font-weight: 300;
+}
+
+.ab-tx {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  width: 100%;
+  max-width: 1100px;
+  text-align: left;
+}
+
+.ab-tx p {
+  font-size: 11px;
+  line-height: 1.6;
+  font-weight: 300;
+  max-width: 420px;
+}
+
+.ab-ph {
+  display: flex;
+  justify-content: flex-end;
+  width: 100%;
+  max-width: 1100px;
+}
+
+.ab-ph img {
+  width: 100%;
+  max-width: 700px;
+  height: auto;
+  object-fit: cover;
+}
+
+/* Our Mission Styles */
+.our-miss {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  background-color: rgb(12, 17, 44);
+  width: 100%;
+  height: 100vh;
+  color: white;
+  font-family: "Merriweather", serif;
+  font-optical-sizing: auto;
+  padding: 20px; /* Added padding for smaller screens */
+}
+
+.ou-m1 {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+.ou-m1 h1 {
+  font-size: 45px;
+  font-weight: 350;
+}
+.ou-m1 img {
+  width: 480px;
+  height: 350px;
+}
+.ou-m2 p {
+  max-width: 380px;
+  margin-bottom: 80px;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+/* Meet Our Team Styles */
+
+.mot {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  align-items: center;
+  width: 100%;
+  height: 130vh;
+  color: white;
+  font-family: "Merriweather", serif;
+  font-optical-sizing: auto;
+  flex-wrap: wrap;
+}
+
+.mt-mt {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  text-align: center;
+  color: black;
+}
+
+.mt-mt h1 {
+  font-size: 45px;
+  font-weight: 300;
+}
+
+.mt-mt p {
+  max-width: 550px;
+  font-size: 13px;
+  font-weight: 350;
+  line-height: 1.6;
+}
+
+.mot2 {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  flex-wrap: wrap;
+  width: 100%;
+}
+.team-mm img {
+  width: 320px;
+  height: 280px;
+}
+
+.team-mm {
+  background: #0c112c;
+  width: 320px;
+  /* !!! ყველაზე მნიშვნელოვანი შესწორება: height: auto; */
+  height: auto;
+  margin: 10px;
+}
+/* ... */
+.baack {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  /* padding-ის ოპტიმიზაცია */
+  padding: 15px;
+}
+.team-mm h5 {
+  font-weight: 300;
+}
+
+.team-mm h3 {
+  font-weight: 300;
+  font-size: 15px;
+}
+
+.team-mm p {
+  max-width: 310px;
+  font-weight: 300;
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+/* Footer Styles */
+
+.footer {
+  display: flex;
+  justify-content: space-around;
+  align-items: flex-start;
+  background-color: #1c1579;
+  width: 100%;
+  height: 100vh;
+  font-family: "Merriweather", serif;
+  padding: 80px 20px;
+}
+
+.left {
+  display: flex;
+  flex-direction: column;
+  gap: 100px;
+  color: white;
+  flex-basis: 45%;
+}
+.left-ph {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+.bt h1 {
+  font-size: 22px;
+  font-weight: 300;
+}
+.left-ph p {
+  max-width: 190px;
+  font-size: 13px;
+  font-weight: 300;
+}
+.left-btl {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+.left-btl > div {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  align-items: flex-start;
+}
+.left-btl a {
+  text-decoration: none;
+  color: white;
+  font-size: 12px;
+}
+.left-bt {
+  width: 170px;
+  height: 35px;
+  color: white;
+  background-color: #1c1579;
+  border: 1px solid white;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+.left-bt:hover {
+  background-color: white;
+  color: black;
+}
+
+.right {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 80px;
+  background-color: #1c1579;
+  color: white;
+  flex-basis: 45%;
+}
+.rg {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 30px;
+  width: 100%;
+  padding: 20px 0;
+}
+.rg h1 {
+  font-size: 24px;
+  font-weight: 300;
+  margin-bottom: 15px;
+}
+.rg > div:nth-child(2) {
+  display: flex;
+  flex-direction: column;
+  width: 320px;
+  position: relative;
+  gap: 5px;
+}
+#email {
+  border: none;
+  border-radius: 0;
+  background-color: transparent;
+  border-bottom: 2px solid white;
+  color: white;
+  font-size: 16px;
+  padding: 8px 0 5px 0;
+  width: 100%;
+}
+#email:focus {
+  outline: none;
+  border-bottom: 2px solid #adc8ff;
+}
+.rg label[for="email"] {
+  font-size: 13px;
+  color: #ffffff;
+  order: -1;
+}
+.ft-bt {
+  width: 320px;
+  height: 40px;
+  background-color: #f7301c;
+  color: white;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  font-size: 15px;
+  transition: 0.3s ease;
+}
+.ft-bt:hover {
+  background-color: white;
+  color: #f7301c;
+  border: 1px solid #f7301c;
+}
+.right p {
+  font-size: 13px;
+  font-weight: 300;
+}
+/* Checkbox Styles */
+.custom-checkbox-input {
+  position: absolute;
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+.custom-checkbox-label {
+  display: inline-flex;
+  align-items: center;
+  cursor: pointer;
+  font-size: 11px;
+  font-weight: 300;
+  margin-right: 0;
+  color: white;
+}
+.custom-checkbox-label::before {
+  content: "";
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  border: 1px solid white;
+  margin-right: 10px;
+  background-color: transparent;
+  transition: background-color 0.2s, border-color 0.2s;
+}
+.custom-checkbox-input:checked + .custom-checkbox-label::before {
+  background-color: #fdfeff;
+  border-color: #adc8ff;
+}
+.custom-checkbox-input:checked + .custom-checkbox-label::after {
+  content: "✓";
+  position: absolute;
+  display: block;
+  color: #1c1579;
+  font-size: 16px;
+  line-height: 1;
+  transform: translate(3px, 0px);
+  font-weight: bold;
+}
+.custom-checkbox-input:invalid:not(:focus):not(:checked)
+  + .custom-checkbox-label {
+  color: rgb(255, 255, 255);
+}
+.custom-checkbox-input:invalid:not(:focus):not(:checked)
+  + .custom-checkbox-label::before {
+  border-color: rgb(255, 255, 255);
+}
+
+@media (max-width: 1024px) {
+  /* About Section */
+  .about {
+    padding: 60px 40px;
+    align-items: center;
+  }
+  .about h1 {
+    align-self: center;
+  }
+
+  /* Our Mission Styles */
+  .our-miss {
+    display: none;
+  }
+  .ou-m1 h1 {
+    font-size: 38px;
+  }
+  .ou-m1 img {
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+  }
+  .ou-m2 p {
+    max-width: 100%;
+    margin-bottom: 0;
+    text-align: center;
+  }
+
+  /* Meet Our Team Styles - TEAM MM & PHOTOS CORRECTION */
+  .mot {
+    height: auto;
+    padding: 60px 20px;
+  }
+  .mot2 {
+    gap: 30px;
+    justify-content: center;
+  }
+  .team-mm {
+    width: 300px;
+    height: auto;
+    margin: 15px;
+  }
+  .team-mm img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+  }
+
+  /* Footer Styles - FOOTER CORRECTION */
+  .footer {
+    height: auto;
+    flex-direction: column;
+    gap: 60px;
+    padding: 60px 20px;
+    align-items: center;
+    text-align: center;
+  }
+  .left {
+    gap: 60px;
+    align-items: center;
+  }
+  .left-ph {
+    align-items: center;
+    text-align: center;
+    gap: 20px;
+  }
+  .right {
+    gap: 60px;
+    align-items: center;
+  }
+  .right p {
+    margin-left: 0;
+    max-width: 350px;
+  }
+  .custom-checkbox-label {
+    margin-right: 0;
+  }
+}
+
+@media (max-width: 768px) {
+  .burger {
+    display: block;
+  }
+  .ch-btn {
+    display: none;
+  }
+  .navbar {
+    display: block;
+    position: absolute;
+    top: 80px;
+    left: 0;
+    width: 100%;
+    max-height: 0; /* Dropdown effect */
+    overflow: hidden;
+    background-color: #ffffff;
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.4);
+    z-index: 999;
+    transition: max-height 0.3s ease-in-out;
+  }
+  .navbar.show {
+    max-height: 500px;
+  }
+  .navbar ul {
+    flex-direction: column;
+    gap: 15px;
+    padding: 15px 0;
+    align-items: center;
+  }
+
+  .navbar a {
+    color: black;
+  }
+
+  /* About Section */
+  .about {
+    padding: 40px 15px;
+    align-items: center;
+  }
+  .about h1 {
+    font-size: 32px;
+    align-self: center;
+  }
+  .ab-tx p {
+    max-width: 100%;
+    text-align: center;
+  }
+  .ab-ph img {
+    max-width: 100%;
+  }
+
+  /* Team Section */
+  .team-mm {
+    width: 90%;
+    max-width: 350px;
+  }
+  .team-mm img {
+    height: 220px;
+  }
+
+  /* Footer */
+  .left-btl {
+    flex-direction: column;
+    gap: 15px;
+  }
+  .left-btl > div {
+    align-items: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .header {
+    height: 55px;
+    padding: 8px 10px;
+  }
+  .navbar {
+    top: 55px;
+  }
+  .logo a {
+    font-size: 16px;
+  }
+
+  /* Titles */
+  .about h1,
+  .our-miss h1,
+  .mt-mt h1 {
+    font-size: 26px;
+  }
+  .bt h1,
+  .rg h1 {
+    font-size: 20px;
+  }
+
+  .about,
+  .our-miss,
+  .mot,
+  .footer {
+    padding: 20px 10px;
+  }
+  .ou-m2 p {
+    text-align: left;
+  }
+
+  /* Team Section */
+  .team-mm {
+    width: 100%;
+    max-width: 300px;
+  }
+  .team-mm img {
+    height: 180px;
+  }
+
+  /* Footer Form */
+  .rg > div:nth-child(2),
+  .ft-bt {
+    width: 100%;
+    max-width: 300px;
+  }
+  .left-bt {
+    max-width: 140px;
+  }
+}
+
+@media (max-width: 380px) {
+  /* Titles */
+  .about h1,
+  .our-miss h1,
+  .mt-mt h1 {
+    font-size: 22px;
+  }
+
+  /* Text Sizes */
+  .ab-tx p,
+  .ou-m2 p,
+  .mt-mt p,
+  .left-ph p,
+  .right p,
+  .team-mm p {
+    font-size: 9.5px;
+    line-height: 1.4;
+  }
+
+  /* Padding & Margins */
+  .about,
+  .our-miss,
+  .mot,
+  .footer {
+    padding: 15px 5px;
+  }
+}
+
+@media (max-width: 320px) {
+  /* Titles */
+  .about h1,
+  .our-miss h1,
+  .mt-mt h1 {
+    font-size: 18px;
+  }
+  .bt h1,
+  .rg h1 {
+    font-size: 16px;
+  }
+
+  .ab-tx p,
+  .ou-m2 p,
+  .mt-mt p,
+  .right p,
+  .left-btl a,
+  .team-mm p {
+    font-size: 8.5px;
+    line-height: 1.3;
+  }
+  .team-mm h3 {
+    font-size: 13px;
+  }
+
+  .about,
+  .our-miss,
+  .mot,
+  .footer {
+    padding: 10px 5px;
+  }
+
+  .team-mm {
+    max-width: 95%;
+  }
+  .team-mm img {
+    height: 160px;
+  }
+
+  /* Footer - ღილაკები და ფორმა */
+  .left-bt {
+    max-width: 90px;
+    height: 25px;
+    font-size: 10px;
+  }
+  .ft-bt {
+    max-width: 250px;
+    height: 30px;
+  }
+}
+
+@media (max-width: 250px) {
+  .header {
+    height: 40px;
+  }
+  .logo a {
+    font-size: 12px;
+  }
+  .navbar {
+    top: 40px;
+  }
+
+  /* Titles */
+  .about h1,
+  .our-miss h1,
+  .mt-mt h1 {
+    font-size: 15px;
+  }
+
+  body,
+  p,
+  a,
+  h5,
+  .team-mm h3 {
+    font-size: 8px !important;
+  }
+
+  /* Footer Cleanup */
+  .left-btl > div {
+    display: none;
+  }
+}
+
+@media (max-width: 200px) {
+  /* Set absolute minimum font size */
+  body,
+  p,
+  a {
+    font-size: 7px !important;
+  }
+  .about h1,
+  .our-miss h1,
+  .mt-mt h1 {
+    font-size: 13px;
+  }
+  .left-ph p:nth-child(2) {
+    display: none;
+  }
+}
